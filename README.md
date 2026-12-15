@@ -8,6 +8,8 @@ Running the project:
 
 After cloning the repository, create and activate a virtual environment, install the required packages, and configure the database connection in Django settings.
 
+Configuration: copy `.env.example` to `.env` and set your own values (Django secret key, MySQL user and password). The `.env` file is git-ignored, so no secret is stored in the repository.
+
 Run the migrations:
 
 python manage.py migrate
